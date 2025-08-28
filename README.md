@@ -1,55 +1,34 @@
-# React Developer Portfolio template
-#### Live Demo https://react-portfolio-v1.netlify.app/
-#### Figma Design https://www.figma.com/community/file/1116246660507537002
-### Preview ( Dark Mode )
+# 🚀 My Developer Portfolio
 
-<img src="/preview.gif" alt="preview" width="600px" />
+A modern and responsive developer portfolio built with **React.js**.  
+This website showcases my projects, skills, and experience in an elegant way, helping recruiters and collaborators learn more about me.
 
-## Follow Below instructions to add your deatils in the portfolio.
+---
 
-### Change and customize every section according to your need, All you need to do is edit `/src/Details.js`
+## ✨ Features
 
-#### Open `/src/Details.js` & modify it as per your need.
+- ⚡ Built with **React.js**  
+- 🎨 Styled with **Tailwind CSS** for a modern, responsive UI
+- 📱 Fully responsive across devices  
+- 🔗 Easy to customize content (projects, skills, socials)  
+- ⚙️ Deployed easily on GitHub Pages, Netlify, or Vercel  
 
-```javascript
-/ Enter your Personal Details here
-export const personalDetails = {
-  name: "Pavan MG",
-  tagline: "I build things for web",
-  img: profile,
-  about: `Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-  Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
-  when an unknown printer took a galley of type and scrambled it to make a type specimen book.`,
-};
+---
 
-// Enter your Social Media URLs here
-export const socialMediaUrl = {
-  linkdein: "https://www.linkedin.com/",
-  github: "https://www.github.com/",
-  twitter: "https://twitter.com/",
-  instagram: "https://www.instagram.com/",
-};
+## 🛠️ Tech Stack
 
-// Enter your Work Experience here
-export const workDetails = [
-  {
-    Position: "Frontend Web Developer",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Full Time",
-    Duration: "Sep 2021 - Dec 2021",
-  }
-];
+- **Frontend:** React.js, JavaScript (ES6+), Tailwind CSS  
+- **Deployment:** Vercel / Netlify / GitHub Pages  
+- **Version Control:** Git & GitHub  
 
-// Enter your Education Details here
-export const eduDetails = { ... };
+---
 
-// Tech Stack and Tools
-export const techStackDetails = { ... };
+## 📸 Screenshots
 
-// Enter your Project Details here
-export const projectDetails = [ ... ];
+![Home](./screenshots/Home.png)
+![About](./screenshots/About.png)
+![TechStack](./screenshots/Tech%20stacks.png) 
+![Projects](./screenshots/Projects.png)
+![Contact](./screenshots/Contact.png)
 
-// Enter your Contact Details here
-export const contactDetails = { ... };
-```
+---

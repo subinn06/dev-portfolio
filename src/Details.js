@@ -1,94 +1,69 @@
 // Enter all your detials in this file
-// Logo images
-import logogradient from "./assets/logo.svg";
-import logo from "./assets/logo2.svg";
+
 // Profile Image
 import profile from "./assets/profile.jpg";
+
 // Tech stack images
 import html from "./assets/techstack/html.png";
 import css from "./assets/techstack/css.png";
-import sass from "./assets/techstack/sass.png";
+import bootstrap from "./assets/techstack/bootstrap.png";
 import js from "./assets/techstack/js.png";
 import react from "./assets/techstack/react.png";
-import redux from "./assets/techstack/redux.png";
-import tailwind from "./assets/techstack/tailwind.png";
-import bootstrap from "./assets/techstack/bootstrap.png";
-import vscode from "./assets/techstack/vscode.png";
+import node from "./assets/techstack/node.png"
+import express from "./assets/techstack/express.png"
+import python from "./assets/techstack/python.png"
 import github from "./assets/techstack/github.png";
 import git from "./assets/techstack/git.png";
+import vscode from "./assets/techstack/vscode.png";
 import npm from "./assets/techstack/npm.png";
-import postman from "./assets/techstack/postman.png";
-import figma from "./assets/techstack/figma.png";
-// Porject Images
-import projectImage1 from "./assets/projects/project1.jpg";
-import projectImage2 from "./assets/projects/project2.jpg";
-import projectImage3 from "./assets/projects/project3.jpg";
-import projectImage4 from "./assets/projects/project4.jpg";
-import projectImage5 from "./assets/projects/project5.jpg";
-import projectImage6 from "./assets/projects/project6.jpg";
 
-// Logos
-export const logos = {
-  logogradient: logogradient,
-  logo: logo,
-};
+// Porject Images
+import projectImage7 from "./assets/projects/project7.jpg";
+import projectImage8 from "./assets/projects/project8.jpg";
+import projectImage9 from "./assets/projects/project9.jpg";
 
 // Enter your Personal Details here
 export const personalDetails = {
-  name: "Pavan MG",
-  tagline: "I build things for web",
+  name: "Subin A",
+  tagline: "A passionate Software Developer!",
   img: profile,
-  about: `Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.`,
+  about1: `I’m a Software Developer specializing in Full Stack Development and Frontend Engineering, with expertise in building responsive web applications that deliver seamless user experiences. Skilled in HTML, CSS, JavaScript, React, Bootstrap, Node.js, Express, Python, SQL, and MongoDB, I bring both strong frontend design skills and solid backend development knowledge.`,
+  about2: `My experience spans creating dynamic user interfaces, developing RESTful APIs, and integrating databases to support scalable, high-performance applications. I am also proficient in Git, GitHub, and version control workflows, ensuring clean collaboration in agile team environments.`,
+  about3: `Certified with the NxtWave Industry Ready Certification (IRC), I continuously stay updated with modern web technologies and best practices in software engineering. My goal is to solve complex problems with efficient, user-focused solutions while contributing to teams that value innovation and growth.`,
 };
 
 // Enter your Social Media URLs here
 export const socialMediaUrl = {
-  linkdein: "https://www.linkedin.com/",
-  github: "https://www.github.com/",
-  twitter: "https://twitter.com/",
-  instagram: "https://www.instagram.com/",
+  linkdein: "https://www.linkedin.com/in/subin06",
+  github: "https://github.com/subinn06",
 };
 
 // Enter your Work Experience here
-export const workDetails = [
+/* export const workDetails = [
   {
-    Position: "Frontend Web Developer",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Full Time",
-    Duration: "Sep 2021 - Dec 2021",
+    Position: "",
+    Company: ``,
+    Location: "",
+    Type: "",
+    Duration: "",
   },
-  {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  },
-  {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  },
-];
+]; */
 
 // Enter your Education Details here
 export const eduDetails = [
   {
-    Position: "Frontend Development",
-    Company: "Udemy, YouTube, Google, Medium",
-    Location: "Online",
+    Position: "Bachelor of Computer Application",
+    Company: "University of Calicut",
+    Location: "Kozhikode",
     Type: "Full Time",
-    Duration: "Jan 2022 - Present",
+    Duration: "2020 - 2023",
   },
   {
-    Position: "Bachelor in Electronics & Communication",
-    Company: `Your College Name here`,
-    Location: "Bengaluru",
+    Position: "Intermediate, Computer Science",
+    Company: `Govt HSS Puthur`,
+    Location: "Kozhikode",
     Type: "Full Time",
-    Duration: "Aug 2020 - Present",
+    Duration: "2017 - 2019",
   },
 ];
 
@@ -98,78 +73,46 @@ export const techStackDetails = {
   css: css,
   js: js,
   react: react,
-  redux: redux,
-  sass: sass,
-  tailwind: tailwind,
   bootstrap: bootstrap,
   vscode: vscode,
-  postman: postman,
   npm: npm,
   git: git,
   github: github,
-  figma: figma,
+  node: node,
+  express: express,
+  python: python,
 };
 
 // Enter your Project Details here
 export const projectDetails = [
   {
-    title: "Project title 1",
-    image: projectImage1,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    title: "Insta Share",
+    image: projectImage7,
+    description: `Insta Share is a React-based social media app where users can log in, view posts, like/unlike them, and explore user profiles. Built with React Router for seamless navigation and REST APIs for authentication and data handling.`,
+    techstack: "HTML/CSS, JavaScript, React",
+    previewLink: "https://instasharesubin.ccbp.tech",
+    githubLink: "https://github.com/subinn06/InstaShare-Clone.git",
   },
   {
-    title: "Project title 2",
-    image: projectImage2,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    title: "Nxt Trendz",
+    image: projectImage8,
+    description: `Nxt Trendz is an e-commerce web app built with React, featuring login authentication, product listings, product detail pages, and secure navigation using React Router and REST APIs.`,
+    techstack: "HTML/CSS, JavaScript, React",
+    previewLink: "https://nxttrendzsubin.ccbp.tech",
+    githubLink: "https://github.com/subinn06/NxtTrendz.git",
   },
   {
-    title: "Project title 3",
-    image: projectImage3,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 4",
-    image: projectImage4,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 5",
-    image: projectImage5,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 6",
-    image: projectImage6,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    title: "Jobby App",
+    image: projectImage9,
+    description: `Jobby App is a job portal application built with React, allowing users to log in, search and filter jobs, view detailed job descriptions, and apply seamlessly through an intuitive UI.`,
+    techstack: "HTML/CSS, JavaScript, React",
+    previewLink: "https://subijobsapp.ccbp.tech",
+    githubLink: "https://github.com/subinn06/Jobby-App.git",
   },
 ];
 
 // Enter your Contact Details here
 export const contactDetails = {
-  email: "hi@example.com",
-  phone: "+91 12345 67890",
+  email: "subinsuresha@gmail.com",
+  phone: "+91 7025665736",
 };
