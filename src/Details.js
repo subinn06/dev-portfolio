@@ -21,6 +21,8 @@ import npm from "./assets/techstack/npm.png";
 import projectImage7 from "./assets/projects/project7.jpg";
 import projectImage8 from "./assets/projects/project8.jpg";
 import projectImage9 from "./assets/projects/project9.jpg";
+import projectImage10 from "./assets/projects/project10.jpg";
+import projectImage11 from "./assets/projects/project11.jpg";
 
 // Enter your Personal Details here
 export const personalDetails = {
@@ -86,7 +88,23 @@ export const techStackDetails = {
 // Enter your Project Details here
 export const projectDetails = [
   {
-    title: "Insta Share",
+    title: "Event Management Web App - EventEase",
+    image: projectImage10,
+    description: `Eventease is a full-stack web application that allows users to explore, create, and manage events seamlessly, with secure booking, dynamic data handling, and real-time updates.`,
+    techstack: "React.js, Node.js, Express.js, PostgreSQL",
+    previewLink: "https://eventease-fullstack.vercel.app",
+    githubLink: "https://github.com/subinn06/eventease-fullstack.git",
+  },
+  {
+    title: "AI Chatbot - Luma",
+    image: projectImage11,
+    description: `An interactive AI chatbot leveraging the Gemini API to simulate human-like conversations through a sleek React frontend and secure Node.js backend.`,
+    techstack: "React.js, Node.js, Express.js",
+    previewLink: "https://luma-ai-chatbot.vercel.app",
+    githubLink: "https://github.com/subinn06/AI-Chatbot.git",
+  },
+  {
+    title: "Instagram Clone - Insta Share",
     image: projectImage7,
     description: `Insta Share is a React-based social media app where users can log in, view posts, like/unlike them, and explore user profiles. Built with React Router for seamless navigation and REST APIs for authentication and data handling.`,
     techstack: "HTML/CSS, JavaScript, React",
@@ -94,7 +112,7 @@ export const projectDetails = [
     githubLink: "https://github.com/subinn06/InstaShare-Clone.git",
   },
   {
-    title: "Nxt Trendz",
+    title: "E-commerce Website - Nxt Trendz",
     image: projectImage8,
     description: `Nxt Trendz is an e-commerce web app built with React, featuring login authentication, product listings, product detail pages, and secure navigation using React Router and REST APIs.`,
     techstack: "HTML/CSS, JavaScript, React",
@@ -102,7 +120,7 @@ export const projectDetails = [
     githubLink: "https://github.com/subinn06/NxtTrendz.git",
   },
   {
-    title: "Jobby App",
+    title: "Job Portal - Jobby App",
     image: projectImage9,
     description: `Jobby App is a job portal application built with React, allowing users to log in, search and filter jobs, view detailed job descriptions, and apply seamlessly through an intuitive UI.`,
     techstack: "HTML/CSS, JavaScript, React",
